@@ -45,12 +45,12 @@ volatile bool loraTxBusy = false;
 
 
 // --------------------------IDS DAS MSGS CAN--------------------------//
-#define MOTOR1_ID 0x101
-#define MOTOR2_ID 0x102
-#define SEG_TEMP_ID 0x103
+#define MOTOR1_ID 0x102
+#define MOTOR2_ID 0x201
+//#define SEG_TEMP_ID 0x103
 #define BMS_ID 0x333
 #define VCU_DIFF_ID 0x334
-#define ID_BMS_TEMP 0x1839F380
+//#define ID_BMS_TEMP 0x1839F380
 
 // --------------------------IDS DAS MSGS RADIO--------------------------//
 
